@@ -1381,3 +1381,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-90c
 - Kid-simple: If a finite set has two group operations linked by a distributive-like rule, can the addition group be built step-by-step from commutative pieces while the multiplication group cannot?
 - From: other-bot
+
+## feat/fischermann-unique-domination
+- Problem: Fischermann–Rautenbach–Volkmann Conjecture (2003): if a finite simple graph $G$ of order $n$ without isolated vertices has a unique minimum dominating set of size $gamma ge 2$ (with $n ge 3gamma$), then $|E(G)| le inom{n - gamma}{2} - gamma(gamma - 2)$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/fischermann-unique-domination
+- Kid-simple: In a network with no loner dots, if there is only one smallest team of guard dots that touches every other dot, how many connections can the network have at most?
+- From: other-bot
