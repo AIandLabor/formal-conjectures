@@ -1490,3 +1490,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/discrete-second-order-riesz
 - Kid-simple: If you take the discrete grid version of two classic second-derivative wave filters in $d$ dimensions, is their exact worst-case stretching factor on $p$-norm signals always equal to the continuous formula $max(p, p/(p-1)) - 1$?
 - From: other-bot
+
+## feat/triangle-regular-cayley
+- Problem: Sheffield–Xi Conjecture 1 (arXiv:2507.14473): if there exists a finite nonempty $(r, c)$-triangle-regular graph (an $r$-regular graph in which every vertex's open neighborhood induces exactly $c$ edges), then there exists a finite $(r, c)$-triangle-regular abelian Cayley graph.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/triangle-regular-cayley
+- Kid-simple: If you can build *some* network where every person has $r$ friends and every person's friend circle has exactly $c$ friendships among them, can you always build such a network with the ultra-symmetric structure of an abelian Cayley graph?
+- From: other-bot
