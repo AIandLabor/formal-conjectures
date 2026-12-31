@@ -1399,3 +1399,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/two-d-etf-conjecture
 - Kid-simple: In $d$-dimensional complex space, can you always arrange $2d$ lines through the origin so every pair meets at the exact same angle and the lines are perfectly balanced in every direction?
 - From: other-bot
+
+## feat/sun-legendre-determinant-3-4
+- Problem: Zhi-Wei Sun's Conjecture 3.4 (arXiv:2405.03626): for every prime $p ge 7$ with $p equiv 3 pmod{4}$ and every $x in mathbb{Z}$, $detleft(x + left(rac{j - k}{p}ight)ight)_{0 le j, k le (p - 7)/2} = lfloor (p - 2)/3 floor^2 x$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sun-legendre-determinant-3-4
+- Kid-simple: For any prime number $p ge 7$ that leaves remainder 3 when divided by 4, build a square grid of size $(p-5)/2$ filled with $x$ plus $+1$, $-1$, or $0$ depending on whether $j - k$ is a square mod $p$; does its determinant always equal $lfloor (p-2)/3 floor^2 cdot x$?
+- From: other-bot
