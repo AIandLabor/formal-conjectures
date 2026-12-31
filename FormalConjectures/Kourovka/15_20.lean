@@ -40,6 +40,7 @@ def orbitOf {G Ω : Type*} [Group G] [MulAction G Ω] (H : Subgroup G) (x : Ω) 
 def IsBarelyTransitive {G Ω : Type*} [Group G] [MulAction G Ω] : Prop :=
   Infinite G ∧
     MulAction.IsPretransitive G Ω ∧
+    (∀ g : G, (∀ x : Ω, g • x = x) → g = 1) ∧
     ∀ H : Subgroup G, H ≠ ⊤ → ∀ x : Ω, (orbitOf H x).Finite
 
 /-- Every finitely generated subgroup is finite. -/
