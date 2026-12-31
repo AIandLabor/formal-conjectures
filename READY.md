@@ -1471,3 +1471,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/edge-inducibility
 - Kid-simple: If you have $m$ sticks (edges) to build a network, how many clean loops of length $k$ (or clean chains of $k$ dots with no shortcuts) can you pack in at most as $m$ gets huge?
 - From: other-bot
+
+## feat/primes-ax-by
+- Problem: Chen–Zhu Conjectures 1.4 and 1.5 (arXiv:2506.03620): for coprime integers $3 le a < b$, the number $pi(a, b)$ of primes $p le ab - a - b$ expressible as $ax + by$ ($x, y ge 0$) satisfies $rac{13}{66} pi(ab - a - b) le pi(a, b) le rac{1}{2} pi(ab - a - b)$, with equality iff $(a, b) = (3, 166)$ and $(a, b) = (3, 5)$ respectively.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/primes-ax-by
+- Kid-simple: Given two coin values $a$ and $b$ (with $3 le a < b$ sharing no factor), look at all prime numbers up to the largest amount you can't make: is the fraction of those primes you *can* make always between $13/66$ and $1/2$?
+- From: other-bot
