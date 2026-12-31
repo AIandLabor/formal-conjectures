@@ -1563,3 +1563,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/n-lagrange-spectrum
 - Kid-simple: If you measure how hard irrational numbers are to approximate by fractions whose denominators get a bonus factor $gcd(t, n)$, is the very lowest possible score always an isolated irrational square root of a fraction?
 - From: other-bot
+
+## feat/unavoidable-digraph-trees
+- Problem: Hons–Klimošová–Kucheriya–Mikšaník–Tkadlec–Tyomkyn Conjectures 1.4 & 1.7 (arXiv:2504.20616): every grounded oriented tree is $delta^+$-enforcible (KAMAK tree conjecture), and every nonempty digraph (resp. oriented graph) with minimum out-degree $ge kell$ (resp. $ge kell/2$) contains the $(k-1)$-subdivision $S^-_{k,ell}$ of the $ell$-leaf in-star (Giant spider conjecture).
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/unavoidable-digraph-trees
+- Kid-simple: In any one-way road network where every intersection has enough outgoing roads, must every "grounded" directed tree (whose merge-points all sit at the same elevation) appear as a sub-network, and do $kell$ outgoing roads (or $kell/2$ with no two-way streets) always force an $ell$-legged inward spider with legs of length $k$?
+- From: other-bot
