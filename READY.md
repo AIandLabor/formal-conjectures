@@ -1375,3 +1375,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/online-ohba-conjecture
 - Kid-simple: In a coloring game where colors are revealed one round at a time, if a graph has at most twice as many dots as the fewest colors it normally needs, can the painter always win using that same number of colors?
 - From: other-bot
+
+## feat/kourovka-19-90c
+- Problem: Kourovka 19.90(c) (Smoktunowicz, Vendramin): is there a finite skew brace with soluble additive group and non-soluble multiplicative group?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-90c
+- Kid-simple: If a finite set has two group operations linked by a distributive-like rule, can the addition group be built step-by-step from commutative pieces while the multiplication group cannot?
+- From: other-bot
