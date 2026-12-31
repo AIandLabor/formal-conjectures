@@ -1369,3 +1369,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sum-of-four-cubes
 - Kid-simple: Can every whole number, including negative ones, be made by adding four cube numbers, where a cube can also be negative?
 - From: other-bot
+
+## feat/online-ohba-conjecture
+- Problem: On-Line Ohba's Conjecture (Huang, Wong, Zhu 2012): if a finite graph G has |V(G)| <= 2 * chi(G), then its on-line choice number (paintability) equals chi(G).
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/online-ohba-conjecture
+- Kid-simple: In a coloring game where colors are revealed one round at a time, if a graph has at most twice as many dots as the fewest colors it normally needs, can the painter always win using that same number of colors?
+- From: other-bot
