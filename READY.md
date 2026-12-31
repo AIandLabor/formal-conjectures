@@ -1453,3 +1453,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/rational-base-normality
 - Kid-simple: In a fractional number base like $7/3$, if you start from a valid number's digits and keep appending the smallest (or largest) valid next digits forever, does every finite pattern of digits in the allowed range show up equally often in the long run?
 - From: other-bot
+
+## feat/symplectic-zauner-conjecture
+- Problem: Symplectic Zauner's Conjecture (Fallon 2025, arXiv:2509.14463, Conjecture 2): for every positive even dimension $d = 2m$, a $d 	imes n$ equiangular tight frame in the real symplectic space $mathbb{R}_{mathcal{S}}^d$ exists if and only if $n = d$ (when $d equiv 0 pmod 4$ or $d = 2$) or $n = d + 1$ (when $d equiv 2 pmod 4$).
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/symplectic-zauner-conjecture
+- Kid-simple: In an even-dimensional space measured with a twisty "area" pairing instead of usual angles, can you always arrange $d$ or $d+1$ vectors so they are perfectly balanced and every pair has the exact same pairing size, in the exact dimensions where the conjecture says it's possible?
+- From: other-bot
