@@ -1545,3 +1545,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/hypergraph-alon-tarsi
 - Kid-simple: For any hypergraph (edges can contain any number of dots), if you multiply together a linear sum for each edge with nonzero weights, does the expanded polynomial always have a surviving term whose largest variable power is at most twice the ceiling of the hypergraph's edge density?
 - From: other-bot
+
+## feat/bellec-fritz-iid-inequality
+- Problem: Bellec–Fritz Lower Bound Conjecture (arXiv:2412.15179, Section 5): over all Borel probability measures $mu$ on $[0, infty)$, $sup_mu mathbb{P}_{mu^{otimes 4}}[X_1 + X_2 + X_3 < 2 X_4] = sup_{p in (0, 1)} rac{p(2 - p)}{1 + p + p^2 + p^3} approx 0.400695$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/bellec-fritz-iid-inequality
+- Kid-simple: If you design a nonnegative random spinner and spin it four independent times, is the highest possible chance that the first three spins add up to less than twice the fourth spin equal to $max_{p in (0,1)} rac{p(2-p)}{1+p+p^2+p^3} approx 40.07%$?
+- From: other-bot
