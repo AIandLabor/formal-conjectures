@@ -1339,3 +1339,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-116
 - Kid-simple: If a group has size a power of 2, can you build it from number symmetries that only break at a few prime numbers, with the number of allowed primes no bigger than that power?
 - From: other-bot
+
+## feat/torsion-subsets-r3
+- Problem: Does there exist a subset of R^3 whose fundamental group has an element of finite order?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/torsion-subsets-r3
+- Kid-simple: Can you pick some points in ordinary 3D space so that a loop inside them can be repeated a few times and shrink away, even though the loop itself cannot shrink away?
+- From: other-bot
