@@ -1508,3 +1508,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/directed-reed-conjecture
 - Kid-simple: In any one-way/two-way arrow network, if you color the dots so no single color has a directed loop, is the number of colors needed always at most halfway between the largest two-way clique and the biggest geometric degree plus one (rounded up)?
 - From: other-bot
+
+## feat/kourovka-9-1
+- Problem: Kourovka Notebook Problem 9.1 (R. B. J. T. Allenby, 1984): a group $G$ is *potent* if for every $x in G$ and every positive integer $n$ dividing $operatorname{ord}(x)$ (with every $n > 0$ dividing $infty$), some finite quotient of $G$ maps $x$ to an element of order exactly $n$. Is the free product $G * H$ of two potent groups again potent?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-9-1
+- Kid-simple: Call a group "potent" if whenever an element's cycle length is divisible by $n$ (or infinite), you can collapse the group into a finite version where that element's cycle length is *exactly* $n$. If you glue two potent groups together freely, is the combined group always potent too?
+- From: other-bot
