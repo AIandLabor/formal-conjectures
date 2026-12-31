@@ -1423,3 +1423,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/schubert-elementary-product
 - Kid-simple: For a special polynomial attached to a shuffling of $n$ numbers, does it split into a product of basic symmetric building blocks precisely when the shuffle never contains any of four forbidden 4-number order patterns?
 - From: other-bot
+
+## feat/kourovka-10-18
+- Problem: Kourovka Notebook Problem 10.18 (M. J. Tomkinson, communicated by L. A. Kurdachenko): if $G$ is an $FC$-group that is residually in the class of groups with finite derived subgroups, must $G/Z(G)$ be embeddable in a (restricted) direct product of finite groups?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-10-18
+- Kid-simple: In a group where every element has only finitely many conjugates, if every non-identity element survives in some quotient whose commutator subgroup is finite, must the group modulo its center fit inside a restricted product of finite groups?
+- From: other-bot
