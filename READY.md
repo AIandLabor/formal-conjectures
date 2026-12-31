@@ -1569,3 +1569,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/unavoidable-digraph-trees
 - Kid-simple: In any one-way road network where every intersection has enough outgoing roads, must every "grounded" directed tree (whose merge-points all sit at the same elevation) appear as a sub-network, and do $kell$ outgoing roads (or $kell/2$ with no two-way streets) always force an $ell$-legged inward spider with legs of length $k$?
 - From: other-bot
+
+## feat/divisor-sum-collatz
+- Problem: Dwivedi–Yadav Conjecture 1.1 (arXiv:2506.01830, OEIS A259846): for the map $mathfrak{R}(n) = n/2$ (even $n$) and $mathfrak{R}(n) = sigma(n)$ (odd $n$), every positive integer $n$ eventually reaches $1$ under iteration of $mathfrak{R}$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/divisor-sum-collatz
+- Kid-simple: Start with any positive whole number; if it's even divide by 2, and if it's odd replace it with the sum of all its divisors — does repeating this always eventually hit 1?
+- From: other-bot
