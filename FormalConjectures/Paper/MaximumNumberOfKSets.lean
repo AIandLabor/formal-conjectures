@@ -24,6 +24,11 @@ A (k)-set of a finite planar point set (P) is a (k)-element subset that is the
 intersection of (P) with an open half-plane. What is the maximum number of (k)-sets
 of an (n)-point set?
 
+For (n) points in general position and (1 \le k \le n/2), Dey proved the upper bound
+(O(n k^{1/3})), and Tóth proved the lower bound (n e^{\Omega(\sqrt{\log k})}). A December 2026
+preprint of Gu claims the stronger upper bound (O_\varepsilon(n k^\varepsilon)) for every (\varepsilon > 0).
+The exact maximum remains open.
+
 *References:*
 * [TOPP 7](https://topp.openproblem.net/p7), (k)-sets.
 -/
