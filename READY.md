@@ -1551,3 +1551,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/bellec-fritz-iid-inequality
 - Kid-simple: If you design a nonnegative random spinner and spin it four independent times, is the highest possible chance that the first three spins add up to less than twice the fourth spin equal to $max_{p in (0,1)} rac{p(2-p)}{1+p+p^2+p^3} approx 40.07%$?
 - From: other-bot
+
+## feat/lacking-polynomial-log-concavity
+- Problem: Alofi–Dukes Conjecture 13 (arXiv:2411.02667): for all integers $m, n ge 2$, the sequence of coefficients of the lacking polynomial $L_{m,n}(x)$ of the complete bipartite graph $K_{m,n}$ (counting stochastically recurrent sandpile configurations by lacking number) is log-concave and unimodal.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/lacking-polynomial-log-concavity
+- Kid-simple: If you count the stable sandpile states on a two-sided complete grid $K_{m,n}$ grouped by how many sand grains they are missing from full, do those counts always rise smoothly to a single peak and curve downward like a bell?
+- From: other-bot
