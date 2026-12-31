@@ -1581,3 +1581,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/ore-three-graphs
 - Kid-simple: If you have at least 6 points connected by links of size up to 3, and every unconnected pair of points has neighbor counts adding up to at least $n + 1$, can you always walk around a full loop visiting every point using a fresh link for each step?
 - From: other-bot
+
+## feat/galois-random-integer-matrices
+- Problem: Anderson–O'Dorney Conjecture 1.2 (arXiv:2506.06463): for every integer $n \ge 2$, the number $M_n(T)$ of $n \times n$ integer matrices with entries bounded in absolute value by $T$ whose characteristic polynomial does not have Galois group $S_n$ satisfies $M_n(T) \asymp T^{n^2 - n + 1} \log T$ as $T \to \infty$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/galois-random-integer-matrices
+- Kid-simple: If you look at bigger and bigger ranges of whole numbers to fill a square grid, how quickly does the number of grids whose special equation has fewer than all possible root symmetries grow?
+- From: other-bot
