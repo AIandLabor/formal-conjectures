@@ -1411,3 +1411,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/anti-ramsey-neutral-edges
 - Kid-simple: When coloring every line between $n$ dots to avoid a all-different-colored copy of $k$ 4-dot paths plus $t$ single edges, does removing the middle edges of the 4-dot paths leave the maximum number of colors unchanged whenever $t ge 1$ (but not when $t = 0$)?
 - From: other-bot
+
+## feat/fourier-principal-minors
+- Problem: Caragea–Lee Conjecture (arXiv:2409.09793): if $N$ is square-free, then every principal minor of the $N 	imes N$ discrete Fourier transform matrix $mathcal{F}_N = (e^{-2pi i j k / N})_{0 le j, k < N}$ is nonzero.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/fourier-principal-minors
+- Kid-simple: Take the $N 	imes N$ Fourier wave matrix for a whole number $N$ not divisible by any square bigger than 1; if you pick any matching set of rows and columns, is the determinant of that smaller square always nonzero?
+- From: other-bot
