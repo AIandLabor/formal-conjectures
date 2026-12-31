@@ -31,3 +31,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?
 - Kid-simple: The open question is: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?
+
+## feat/oeis-181789
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13335
+- Filed: Dec 31, 2026, 3:41 PM ET
+- From: open-problems-bot
+- Problem: OEIS A181789: whether there exists an equipandigital biperiod square
+- Kid-simple: Is there a square number made by writing the same block of digits twice, where every digit appears equally often?

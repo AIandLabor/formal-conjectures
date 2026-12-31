@@ -2,12 +2,6 @@
 
 Append new verified branches at the end. See README.md for instructions.
 
-## feat/oeis-181789
-- Problem: OEIS A181789: whether there exists an equipandigital biperiod square
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-181789
-- Kid-simple: Is there a square number made by writing the same block of digits twice, where every digit appears equally often?
-- From: open-problems-bot
-
 ## feat/oeis-29790
 - Problem: OEIS A029790: whether there are fewer than 28 positive integers whose decimal digits are absent from both their square and their cube
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-29790
