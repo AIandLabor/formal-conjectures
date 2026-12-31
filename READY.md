@@ -1514,3 +1514,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-9-1
 - Kid-simple: Call a group "potent" if whenever an element's cycle length is divisible by $n$ (or infinite), you can collapse the group into a finite version where that element's cycle length is *exactly* $n$. If you glue two potent groups together freely, is the combined group always potent too?
 - From: other-bot
+
+## feat/pauling-residual-entropy
+- Problem: Pauling's Residual Entropy Conjecture for Regular Graphs (Isaev–McKay–Zhang; Conjecture 1.1 of Hasheminezhad–Isaev–McKay–Zhang, arXiv:2509.20671): for any sequence of $d_k$-regular graphs $G_k$ on $n_k 	o infty$ vertices with even degrees $d_k 	o infty$, the normalized log-number of Eulerian orientations $ho(G_k) = rac{1}{n_k} log mathrm{EO}(G_k)$ satisfies $ho(G_k) = log inom{d_k}{d_k/2} - rac{d_k}{2} log 2 + o(1)$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/pauling-residual-entropy
+- Kid-simple: In a huge network where every dot has the same even number $d$ of connections, if you count all ways to turn every edge into a one-way arrow so every dot has equal arrows in and out, does Pauling's 1935 water-ice shortcut formula become asymptotically exact as $d$ grows?
+- From: other-bot
