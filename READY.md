@@ -1532,3 +1532,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/quantum-pascal-log-concavity
 - Kid-simple: In the polynomial ("quantum") version of Pascal's triangle, if you walk along any straight diagonal line with slope $alpha/eta$ ($alpha ge -1, eta ge 0$), do the cross-differences $a_{m+i} a_m - a_{m+i+1} a_{m-1}$ always come out symmetric, non-negative, and single-peaked?
 - From: other-bot
+
+## feat/kourovka-5-67
+- Problem: Kourovka Notebook Problem 5.67 (V. P. Shunkov, 1976): is every periodic residually finite group satisfying the weak minimum condition for subgroups ($mathrm{Min}$-$infty$) finite?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-5-67
+- Kid-simple: Suppose every element of a group loops back to the identity in finitely many steps, every non-identity element can be separated in a finite quotient, and you can't keep taking infinitely smaller subgroups forever. Must the group be finite?
+- From: other-bot
