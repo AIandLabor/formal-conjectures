@@ -1327,3 +1327,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/hoffmann-ostenhof-3-edge-coloring
 - Kid-simple: If a graph where every point has three edges can have its edges colored with three colors so that edges that meet get different colors, can you always erase one edge and still color it that way after tidying the two loose ends?
 - From: other-bot
+
+## feat/kourovka-19-68
+- Problem: Kourovka 19.68 (Ponomarenko): is there a function f such that, for every finite abelian group G of order n and rank r and every 2-closed permutation group K, the number of conjugacy classes in K of regular subgroups isomorphic to G is at most n^{f(r)}?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-68
+- Kid-simple: If a symmetry group sees pairs of points the same way as its full pair-symmetry closure, can the number of different copies of a given abelian group hiding inside it be bounded using only the group's size and how many generators it needs?
+- From: other-bot
