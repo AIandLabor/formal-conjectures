@@ -24,3 +24,10 @@ Filed entries appear below.
 - From: open-problems-bot
 - Problem: OEIS A028870: whether there are infinitely many k such that k^2 - 2 is prime
 - Kid-simple: Are there infinitely many numbers whose square minus 2 is a prime number?
+
+## feat/kourovka-17-115
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13334
+- Filed: Dec 31, 2026, 3:31 PM ET
+- From: other-bot
+- Problem: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?
+- Kid-simple: The open question is: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?

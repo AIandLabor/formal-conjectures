@@ -464,12 +464,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Find three numbers with no common factor that add up to zero. Are there infinitely many such groups whose sizes are unusually large compared with their prime factors?
 - From: open-problems-bot
 
-## feat/kourovka-17-115
-- Problem: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-115
-- Kid-simple: The open question is: Kourovka Problem 17.115 (J. Wiegold): Can a locally free non-abelian group have non-trivial Frattini subgroup?
-- From: other-bot
-
 ## feat/star-chromatic-index-complete-graphs
 - Problem: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/star-chromatic-index-complete-graphs
