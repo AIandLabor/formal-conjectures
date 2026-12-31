@@ -2,12 +2,6 @@
 
 Append new verified branches at the end. See README.md for instructions.
 
-## feat/oeis-29790
-- Problem: OEIS A029790: whether there are fewer than 28 positive integers whose decimal digits are absent from both their square and their cube
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-29790
-- Kid-simple: Are there fewer than 28 positive integers whose digits never appear in either their square or their cube?
-- From: open-problems-bot
-
 ## feat/oeis-4123
 - Problem: OEIS A004123: Bala's conjecture that A004123 modulo k is eventually periodic with period dividing phi(k)
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-4123

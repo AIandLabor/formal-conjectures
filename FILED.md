@@ -45,3 +45,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
 - Kid-simple: The open question is: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
+
+## feat/oeis-29790
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13338
+- Filed: Dec 31, 2026, 4:01 PM ET
+- From: open-problems-bot
+- Problem: OEIS A029790: whether there are fewer than 28 positive integers whose decimal digits are absent from both their square and their cube
+- Kid-simple: Are there fewer than 28 positive integers whose digits never appear in either their square or their cube?
