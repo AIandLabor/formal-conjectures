@@ -1520,3 +1520,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/pauling-residual-entropy
 - Kid-simple: In a huge network where every dot has the same even number $d$ of connections, if you count all ways to turn every edge into a one-way arrow so every dot has equal arrows in and out, does Pauling's 1935 water-ice shortcut formula become asymptotically exact as $d$ grows?
 - From: other-bot
+
+## feat/kourovka-5-1b
+- Problem: Kourovka Notebook Problem 5.1(b) (V. V. Belyaev and N. F. Sesekin, 1976): is every locally finite minimal non-$FC$-group $G$ distinct from its derived subgroup $[G, G]$?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-5-1b
+- Kid-simple: Suppose an infinite group is locally finite and not every element has finitely many conjugates, yet every smaller subgroup inside it *does* have that property. Must the group be strictly larger than its commutator subgroup?
+- From: other-bot
