@@ -1405,3 +1405,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sun-legendre-determinant-3-4
 - Kid-simple: For any prime number $p ge 7$ that leaves remainder 3 when divided by 4, build a square grid of size $(p-5)/2$ filled with $x$ plus $+1$, $-1$, or $0$ depending on whether $j - k$ is a square mod $p$; does its determinant always equal $lfloor (p-2)/3 floor^2 cdot x$?
 - From: other-bot
+
+## feat/anti-ramsey-neutral-edges
+- Problem: Ghalavand–Jie–Jin–Li–Pan Conjecture (arXiv:2512.10676): for $G = k P_4 cup t P_2$, deleting any $s le k$ internal edges of the $P_4$ components does not change the anti-Ramsey number $operatorname{AR}(n, G)$ when $k ge 1, t ge 1, n ge 4k + 2t$, whereas neutrality fails for $t = 0, k ge 2, n ge 4k$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/anti-ramsey-neutral-edges
+- Kid-simple: When coloring every line between $n$ dots to avoid a all-different-colored copy of $k$ 4-dot paths plus $t$ single edges, does removing the middle edges of the 4-dot paths leave the maximum number of colors unchanged whenever $t ge 1$ (but not when $t = 0$)?
+- From: other-bot
