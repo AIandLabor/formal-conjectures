@@ -1557,3 +1557,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/lacking-polynomial-log-concavity
 - Kid-simple: If you count the stable sandpile states on a two-sided complete grid $K_{m,n}$ grouped by how many sand grains they are missing from full, do those counts always rise smoothly to a single peak and curve downward like a bell?
 - From: other-bot
+
+## feat/n-lagrange-spectrum
+- Problem: Dong–Dupont–O'Dorney–Waitkus Conjecture 1.1 (arXiv:2409.15480): for every positive integer $n$, the lowest point $min mathcal{L}_n$ of the $n$-Lagrange spectrum is an isolated point of $mathcal{L}_n$ and is the irrational square root of a rational number.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/n-lagrange-spectrum
+- Kid-simple: If you measure how hard irrational numbers are to approximate by fractions whose denominators get a bonus factor $gcd(t, n)$, is the very lowest possible score always an isolated irrational square root of a fraction?
+- From: other-bot
