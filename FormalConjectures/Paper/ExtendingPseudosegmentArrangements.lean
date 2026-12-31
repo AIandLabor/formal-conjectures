@@ -23,6 +23,9 @@ public import FormalConjecturesUtil
 How many intersections among an arrangement of pseudosegments must be added as vertices
 so that the subdivided arrangement extends to a pseudoline arrangement?
 
+Chan proved that O(n log n) added vertices always suffice, in the worst case over
+arrangements of n pseudosegments. The exact worst-case number remains open.
+
 *References:*
 * [TOPP 34](https://topp.openproblem.net/p34), extending pseudosegment arrangements by subdivision.
 -/
