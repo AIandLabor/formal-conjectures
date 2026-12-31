@@ -23,6 +23,9 @@ public import FormalConjecturesUtil
 How many inward-facing π-floodlights, placed at vertices with at most one per vertex,
 are always sufficient to illuminate any polygon of n vertices?
 
+The worst-case number is between (9/14)n - O(1) (Speckmann and Tóth) and (2/3)n - 1
+(Speckmann and Tóth). The exact value remains open.
+
 *References:*
 * [TOPP 23](https://topp.openproblem.net/p23), Vertex π-Floodlights.
 -/
