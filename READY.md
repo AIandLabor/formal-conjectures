@@ -1351,3 +1351,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kynea-primes
 - Kid-simple: If you take a power of 2, add 1, square it, and subtract 2, can the answer be a prime number infinitely often?
 - From: other-bot
+
+## feat/monochromatic-reachability-digraphs
+- Problem: Monochromatic reachability in arc-coloured digraphs: for every k, is there an integer f(k) such that every finite digraph whose arcs are coloured with k colours has a set S, a union of f(k) stable sets, such that every vertex has a monochromatic directed path to some vertex of S?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/monochromatic-reachability-digraphs
+- Kid-simple: If arrows between dots are painted with a few colours, can you always pick a small collection of dots, with no arrows inside each group, so that every dot can follow arrows of one colour to one of those picked dots?
+- From: other-bot
