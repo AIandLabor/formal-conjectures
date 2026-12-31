@@ -94,4 +94,8 @@ def identityAutomorphism : VarietyAutomorphism where
   inv_maps_variety := fun _ h => h
   order_preserving := fun _ _ _ _ => Iff.rfl
 
+/-- The identity automorphism fixes every variety. -/
+@[category test, AMS 8]
+theorem identityAutomorphism_fixes (V : Set Identity) : identityAutomorphism.toFun V = V := rfl
+
 end Kourovka.«8.27»
