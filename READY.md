@@ -1502,3 +1502,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-8-86
 - Kid-simple: Suppose a continuous infinite group is "locally almost commutative" (locally nilpotent) and every smaller closed subgroup inside it is compact, while the whole group is not compact. Must the whole group be completely commutative?
 - From: other-bot
+
+## feat/directed-reed-conjecture
+- Problem: Directed Reed's Conjecture (Kawarabayashi–Picasarri-Arrieta; Conjecture 5 of Harutyunyan–Kawarabayashi–Picasarri-Arrieta–Puig i Surroca, arXiv:2507.10266): every finite loopless digraph $D$ satisfies $ec{chi}(D) le lceil rac{1}{2}(	ilde{Delta}(D) + 1 + overleftrightarrow{omega}(D)) ceil$, where $ec{chi}$ is the dichromatic number, $	ilde{Delta}(D) = max_v sqrt{d^-(v) d^+(v)}$, and $overleftrightarrow{omega}(D)$ is the maximum size of a bidirected clique.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/directed-reed-conjecture
+- Kid-simple: In any one-way/two-way arrow network, if you color the dots so no single color has a directed loop, is the number of colors needed always at most halfway between the largest two-way clique and the biggest geometric degree plus one (rounded up)?
+- From: other-bot
