@@ -1345,3 +1345,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/torsion-subsets-r3
 - Kid-simple: Can you pick some points in ordinary 3D space so that a loop inside them can be repeated a few times and shrink away, even though the loop itself cannot shrink away?
 - From: other-bot
+
+## feat/kynea-primes
+- Problem: Are there infinitely many Kynea primes, that is, primes of the form (2^n + 1)^2 - 2?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kynea-primes
+- Kid-simple: If you take a power of 2, add 1, square it, and subtract 2, can the answer be a prime number infinitely often?
+- From: other-bot
