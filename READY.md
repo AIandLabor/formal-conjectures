@@ -1393,3 +1393,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-10-17
 - Kid-simple: In a group where every element only has finitely many "look-alikes" under conjugation, if the part measuring non-commutativity fits inside a limited product of finite groups, must the whole group modulo its center fit inside one too?
 - From: other-bot
+
+## feat/two-d-etf-conjecture
+- Problem: Weak $d 	imes 2d$ ETF Conjecture (Fallon–Iverson 2023) and 2-Circulant $d 	imes 2d$ ETF Conjecture (Iverson–Jasper–Mixon, arXiv:2410.17379): for every $d ge 1$, does there exist a $d 	imes 2d$ complex equiangular tight frame (and one built from two $d 	imes d$ circulant blocks)?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/two-d-etf-conjecture
+- Kid-simple: In $d$-dimensional complex space, can you always arrange $2d$ lines through the origin so every pair meets at the exact same angle and the lines are perfectly balanced in every direction?
+- From: other-bot
