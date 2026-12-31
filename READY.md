@@ -1459,3 +1459,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/symplectic-zauner-conjecture
 - Kid-simple: In an even-dimensional space measured with a twisty "area" pairing instead of usual angles, can you always arrange $d$ or $d+1$ vectors so they are perfectly balanced and every pair has the exact same pairing size, in the exact dimensions where the conjecture says it's possible?
 - From: other-bot
+
+## feat/kourovka-11-18
+- Problem: Kourovka Notebook Problem 11.18 (R. Brandl, 1990): for positive integers $a, b$, is the two-generator group $G(a, b) = langle x, y mid x = [x, {}_a y],, y = [y, {}_b x] angle$ finite?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-11-18
+- Kid-simple: If you build a group from just two moves $x$ and $y$ with two twisted-commutator rules $x = [x, {}_a y]$ and $y = [y, {}_b x]$, does the group always have only finitely many elements?
+- From: other-bot
