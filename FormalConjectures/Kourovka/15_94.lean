@@ -50,7 +50,7 @@ If $G$ is the free product of $n$ nontrivial groups, is the weight of $G$ at lea
 theorem kourovka_15_94_a :
     ∀ (n : ℕ) (G : Fin n → Type) (_ : ∀ i, Group (G i)),
       (∀ i, Nontrivial (G i)) →
-        n ≤ 2 * weight (Monoid.CoprodI G) := by
+        ∀ S : Finset (Monoid.CoprodI G), NormallyGenerates S → n ≤ 2 * S.card := by
   sorry
 
 /--
@@ -62,7 +62,7 @@ The same lower bound if every factor is cyclic.
 theorem kourovka_15_94_b :
     ∀ (n : ℕ) (G : Fin n → Type) (_ : ∀ i, Group (G i)),
       (∀ i, Nontrivial (G i)) → (∀ i, IsCyclic (G i)) →
-        n ≤ 2 * weight (Monoid.CoprodI G) := by
+        ∀ S : Finset (Monoid.CoprodI G), NormallyGenerates S → n ≤ 2 * S.card := by
   sorry
 
 /--
@@ -74,7 +74,7 @@ The same lower bound for a free product of three nontrivial groups.
 theorem kourovka_15_94_c :
     ∀ (G : Fin 3 → Type) (_ : ∀ i, Group (G i)),
       (∀ i, Nontrivial (G i)) →
-        3 ≤ 2 * weight (Monoid.CoprodI G) := by
+        ∀ S : Finset (Monoid.CoprodI G), NormallyGenerates S → 3 ≤ 2 * S.card := by
   sorry
 
 /-- The empty set normally generates the trivial group. -/
