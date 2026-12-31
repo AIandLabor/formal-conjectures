@@ -1477,3 +1477,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/primes-ax-by
 - Kid-simple: Given two coin values $a$ and $b$ (with $3 le a < b$ sharing no factor), look at all prime numbers up to the largest amount you can't make: is the fraction of those primes you *can* make always between $13/66$ and $1/2$?
 - From: other-bot
+
+## feat/three-good-partition
+- Problem: Gurvich–Naumova Conjecture 1 (arXiv:2508.00946): for every positive integer $n$, the set ${1, dots, n}$ can be partitioned into subsets of size at most $3$ such that the sum of elements in every subset is a power of $3$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/three-good-partition
+- Kid-simple: Can you always split the numbers $1$ through $n$ into groups of $1$, $2$, or $3$ numbers so that every group adds up to a power of $3$ ($1, 3, 9, 27, dots$)?
+- From: other-bot
