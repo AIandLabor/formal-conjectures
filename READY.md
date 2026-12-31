@@ -1435,3 +1435,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kahn-saks-width-balancing
 - Kid-simple: If you have a set of tasks with prerequisite rules and a huge group of tasks that don't depend on each other, must there be two tasks that come in either order almost exactly 50-50 across all valid schedules?
 - From: other-bot
+
+## feat/lipschitz-weak-star-separability
+- Problem: Candido–Cúth–Vejnar Conjecture A (arXiv:2406.03982): if $(M, x_0)$ is a pointed metric space with a dense subset of cardinality at most the continuum $mathfrak{c}$, then the space of Lipschitz functions $(operatorname{Lip}_0(M), w^*) cong (mathcal{F}(M)^*, w^*)$ is separable.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/lipschitz-weak-star-separability
+- Kid-simple: If a metric space can be approximated by a continuum-sized set of points, does the space of all Lipschitz functions on it always have a countable set of functions that approximates every other one in the weak-star topology?
+- From: other-bot
