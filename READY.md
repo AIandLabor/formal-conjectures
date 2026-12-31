@@ -1526,3 +1526,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-5-1b
 - Kid-simple: Suppose an infinite group is locally finite and not every element has finitely many conjugates, yet every smaller subgroup inside it *does* have that property. Must the group be strictly larger than its commutator subgroup?
 - From: other-bot
+
+## feat/quantum-pascal-log-concavity
+- Problem: Gutiérrez–Krattenthaler Conjecture 2 (arXiv:2509.22648): for all integers $n ge k ge 0$, $alpha ge -1$, and $eta ge 0$, the diagonal $egin{bmatrix} n - jalpha \ k + jeta end{bmatrix}$ ($j = 0, 1, 2, dots$) of the quantum Pascal triangle is strongly Schur log-concave (every $a_{m+i} a_m - a_{m+i+1} a_{m-1}$ is a centred unimodal Laurent polynomial with non-negative coefficients).
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/quantum-pascal-log-concavity
+- Kid-simple: In the polynomial ("quantum") version of Pascal's triangle, if you walk along any straight diagonal line with slope $alpha/eta$ ($alpha ge -1, eta ge 0$), do the cross-differences $a_{m+i} a_m - a_{m+i+1} a_{m-1}$ always come out symmetric, non-negative, and single-peaked?
+- From: other-bot
