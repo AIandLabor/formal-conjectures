@@ -1387,3 +1387,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/fischermann-unique-domination
 - Kid-simple: In a network with no loner dots, if there is only one smallest team of guard dots that touches every other dot, how many connections can the network have at most?
 - From: other-bot
+
+## feat/kourovka-10-17
+- Problem: Kourovka Notebook Problem 10.17 (M. J. Tomkinson, communicated by L. A. Kurdachenko): if $G$ is an $FC$-group whose derived subgroup $[G, G]$ embeds into a (restricted) direct product of finite groups, must $G/Z(G)$ also embed into a (restricted) direct product of finite groups?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-10-17
+- Kid-simple: In a group where every element only has finitely many "look-alikes" under conjugation, if the part measuring non-commutativity fits inside a limited product of finite groups, must the whole group modulo its center fit inside one too?
+- From: other-bot
