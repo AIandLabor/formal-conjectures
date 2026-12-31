@@ -1465,3 +1465,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-11-18
 - Kid-simple: If you build a group from just two moves $x$ and $y$ with two twisted-commutator rules $x = [x, {}_a y]$ and $y = [y, {}_b x]$, does the group always have only finitely many elements?
 - From: other-bot
+
+## feat/edge-inducibility
+- Problem: Wang–Zhao–Lu Edge-Inducibility Conjectures (arXiv:2509.17502, Conjectures 1.8, 1.9, 1.10): asymptotic formulas for the maximum number $ho(H, m)$ of induced copies of a cycle $C_k$ ($k ge 5$) or path $P_k$ ($k ge 4$ even, $k ge 5$ odd) in a graph with $m$ edges.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/edge-inducibility
+- Kid-simple: If you have $m$ sticks (edges) to build a network, how many clean loops of length $k$ (or clean chains of $k$ dots with no shortcuts) can you pack in at most as $m$ gets huge?
+- From: other-bot
