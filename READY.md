@@ -1483,3 +1483,10 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/three-good-partition
 - Kid-simple: Can you always split the numbers $1$ through $n$ into groups of $1$, $2$, or $3$ numbers so that every group adds up to a power of $3$ ($1, 3, 9, 27, dots$)?
 - From: other-bot
+
+## feat/discrete-second-order-riesz
+- Problem: Bañuelos–Kim Conjecture 1.4 (arXiv:2504.18739, equations (1.22)–(1.23)): for every dimension $d ge 2$, $1 < p < infty$, and distinct coordinates $j 
+eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of the discrete second-order Riesz transforms satisfy $|2 R_{mathrm{dis}}^{(jk)}|_{ell^p 	o ell^p} = p^* - 1$ and $|R_{mathrm{dis}}^{(jj)} - R_{mathrm{dis}}^{(kk)}|_{ell^p 	o ell^p} = p^* - 1$, where $p^* = max(p, p/(p-1))$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/discrete-second-order-riesz
+- Kid-simple: If you take the discrete grid version of two classic second-derivative wave filters in $d$ dimensions, is their exact worst-case stretching factor on $p$-norm signals always equal to the continuous formula $max(p, p/(p-1)) - 1$?
+- From: other-bot
