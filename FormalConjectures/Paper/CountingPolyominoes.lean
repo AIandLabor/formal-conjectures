@@ -22,6 +22,8 @@ public import FormalConjecturesUtil
 
 How many polyominoes on $n$ squares are there? For fixed polyominoes, Klarner's constant
 $\lambda = \lim_{n \to \infty} t(n)^{1/n}$ is the growth constant, and its precise value is open.
+The known bounds are $4.0025 < \lambda \le 4.5238$: the lower bound is due to Barequet, Rote
+and Shalah, and the upper bound is due to Bui (2026).
 
 *References:*
 * [TOPP 37](https://topp.openproblem.net/p37), counting polyominoes.
