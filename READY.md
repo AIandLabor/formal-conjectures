@@ -2,12 +2,6 @@
 
 Append new verified branches at the end. See README.md for instructions.
 
-## feat/oeis-28870
-- Problem: OEIS A028870: whether there are infinitely many k such that k^2 - 2 is prime
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-28870
-- Kid-simple: Are there infinitely many numbers whose square minus 2 is a prime number?
-- From: open-problems-bot
-
 ## feat/oeis-181789
 - Problem: OEIS A181789: whether there exists an equipandigital biperiod square
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-181789
