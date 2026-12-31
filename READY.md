@@ -1441,3 +1441,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/lipschitz-weak-star-separability
 - Kid-simple: If a metric space can be approximated by a continuum-sized set of points, does the space of all Lipschitz functions on it always have a countable set of functions that approximates every other one in the weak-star topology?
 - From: other-bot
+
+## feat/vu-codegree-coloring
+- Problem: Vu's Conjecture (2002; Conjecture 1.1 of Cook–Kang–Robinson–Zwaneveld, arXiv:2510.15553): for fixed $arepsilon_1, arepsilon_2 > 0$ and large $Delta(G)$, if $Delta_2(G) ge arepsilon_1 Delta(G)$ then $chi(G) le (1 + arepsilon_2)Delta_2(G)$ (and likewise for the list chromatic number $chi_ell(G)$).
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/vu-codegree-coloring
+- Kid-simple: In a large network where the biggest number of shared neighbors between any two dots is at least a fixed fraction of the maximum degree, can the network always be colored using barely more colors than that maximum number of shared neighbors?
+- From: other-bot
