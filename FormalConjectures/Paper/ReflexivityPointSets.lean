@@ -76,13 +76,14 @@ noncomputable def reflexivity {n : ℕ} [NeZero n] (p : Fin n → Point) : ℕ :
 /--
 **Reflexivity conjecture.**
 
-Is `ρ(n) = ⌊n / 4⌋`? That is, does every set of `n` points have a polygonization with at most
+Is `ρ(n) = ⌊n / 4⌋`? That is, does every set of `n` points that admits a simple polygonization have a polygonization with at most
 `⌊n / 4⌋` reflex vertices, while some set needs that many?
 -/
 @[category research open, question, AMS 52]
 theorem reflexivity_conjecture :
     ∀ (n : ℕ) [NeZero n], 3 ≤ n →
       (∀ p : Fin n → Point, Function.Injective p →
+        (∃ σ : Equiv.Perm (Fin n), SimplePolygonization p σ) →
         ∃ σ : Equiv.Perm (Fin n), SimplePolygonization p σ ∧ reflexCount p σ ≤ n / 4) ∧
       ∃ p : Fin n → Point, Function.Injective p ∧ reflexivity p = n / 4 := by
   sorry
