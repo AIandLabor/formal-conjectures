@@ -1429,3 +1429,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-10-18
 - Kid-simple: In a group where every element has only finitely many conjugates, if every non-identity element survives in some quotient whose commutator subgroup is finite, must the group modulo its center fit inside a restricted product of finite groups?
 - From: other-bot
+
+## feat/kahn-saks-width-balancing
+- Problem: Kahn–Saks Width-Balancing Conjecture (1984): for every $arepsilon > 0$, there exists $W$ such that every finite poset of width at least $W$ has two distinct elements $x, y$ with $|mathbb{P}(x prec y) - 1/2| < arepsilon$ over uniformly random linear extensions.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kahn-saks-width-balancing
+- Kid-simple: If you have a set of tasks with prerequisite rules and a huge group of tasks that don't depend on each other, must there be two tasks that come in either order almost exactly 50-50 across all valid schedules?
+- From: other-bot
