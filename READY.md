@@ -1357,3 +1357,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/monochromatic-reachability-digraphs
 - Kid-simple: If arrows between dots are painted with a few colours, can you always pick a small collection of dots, with no arrows inside each group, so that every dot can follow arrows of one colour to one of those picked dots?
 - From: other-bot
+
+## feat/nsw-primes
+- Problem: Are there infinitely many Newman–Shanks–Williams primes, that is, prime terms of the sequence defined by S(0) = 1, S(1) = 7 and S(n) = 6 S(n-1) - S(n-2)?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/nsw-primes
+- Kid-simple: Start with 1 and 7, and keep making the next number by taking six times the last one and subtracting the one before that. Can infinitely many of those numbers be primes?
+- From: other-bot
