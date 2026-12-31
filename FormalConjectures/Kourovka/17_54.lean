@@ -61,9 +61,12 @@ def IsHereditary (F : GroupClass) : Prop :=
     F.mem G → F.mem { carrier := H, group := inferInstance, finite := inferInstance }
 
 /-- The subgroup of `G` inducing the identity on a chief factor is encoded by the
-centralizer of the quotient action. We use the centralizer of `H` modulo `K` inside `G`. -/
+centralizer of the quotient action. This is the preimage of the centralizer of the image of `H` in `G / K`, when `K` is normal. -/
 def chiefCentralizer {G : Type} [Group G] (H K : Subgroup G) : Subgroup G :=
-  Subgroup.centralizer ((H : Set G)) ⊔ K
+  let N := Subgroup.normalClosure (K : Set G)
+  (Subgroup.centralizer
+      ((H.map (QuotientGroup.mk' N) : Subgroup (G ⧸ N)) : Set (G ⧸ N))).comap
+    (QuotientGroup.mk' N)
 
 /-- A local formation: there is a formation-valued function on primes such that `G` lies
 in the formation exactly when, for every chief factor, the quotient by its centralizer
