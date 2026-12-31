@@ -1333,3 +1333,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-68
 - Kid-simple: If a symmetry group sees pairs of points the same way as its full pair-symmetry closure, can the number of different copies of a given abelian group hiding inside it be bounded using only the group's size and how many generators it needs?
 - From: other-bot
+
+## feat/kourovka-18-116
+- Problem: Kourovka 18.116 (Schmid): for a finite 2-group G of order 2^n, is there a set S of at most n primes such that G is a quotient of the Galois group of the maximal 2-extension of Q unramified outside S and infinity?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-116
+- Kid-simple: If a group has size a power of 2, can you build it from number symmetries that only break at a few prime numbers, with the number of allowed primes no bigger than that power?
+- From: other-bot
