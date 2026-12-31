@@ -1538,3 +1538,10 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-5-67
 - Kid-simple: Suppose every element of a group loops back to the identity in finitely many steps, every non-identity element can be separated in a finite quotient, and you can't keep taking infinitely smaller subgroups forever. Must the group be finite?
 - From: other-bot
+
+## feat/hypergraph-alon-tarsi
+- Problem: Anholcer–Bosek–Gutowski–Lasoń–Przybyło–Serra–Vena–Zając Conjecture 4 (arXiv:2501.00157): for every finite (multi)hypergraph $H = (V, E)$ with nonempty edges and every hypergraph polynomial $p(x) = prod_{e in E} sum_{i in e} a_{e, i} x_i$ ($a_{e,i} 
+eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 lceil mathrm{ed}(H) ceil + 1$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/hypergraph-alon-tarsi
+- Kid-simple: For any hypergraph (edges can contain any number of dots), if you multiply together a linear sum for each edge with nonzero weights, does the expanded polynomial always have a surviving term whose largest variable power is at most twice the ceiling of the hypergraph's edge density?
+- From: other-bot
