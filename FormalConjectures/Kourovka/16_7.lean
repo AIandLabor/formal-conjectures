@@ -43,7 +43,7 @@ def MembershipDecidable (G : Type*) [Group G] [Primcodable G] : Prop :=
 of finite rank at least 2. -/
 def IsSemidirectOfFreeGroups (G : Type*) [Group G] : Prop :=
   ∃ (N H : Subgroup G) (n m : ℕ),
-    2 ≤ n ∧ 2 ≤ m ∧
+    2 ≤ n ∧ n = m ∧
     N.Normal ∧
     N ⊔ H = ⊤ ∧
     N ⊓ H = ⊥ ∧
