@@ -458,12 +458,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Find three numbers with no common factor that add up to zero. Are there infinitely many such groups whose sizes are unusually large compared with their prime factors?
 - From: open-problems-bot
 
-## feat/star-chromatic-index-complete-graphs
-- Problem: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/star-chromatic-index-complete-graphs
-- Kid-simple: The open question is: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
-- From: other-bot
-
 ## feat/kourovka-17-126
 - Problem: Kourovka Problem 17.126 (P. Shumyatsky): if a residually finite group satisfies [x, y]^n = 1, must its commutator subgroup be locally finite?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-126

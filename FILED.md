@@ -38,3 +38,10 @@ Filed entries appear below.
 - From: open-problems-bot
 - Problem: OEIS A181789: whether there exists an equipandigital biperiod square
 - Kid-simple: Is there a square number made by writing the same block of digits twice, where every digit appears equally often?
+
+## feat/star-chromatic-index-complete-graphs
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13337
+- Filed: Dec 31, 2026, 3:51 PM ET
+- From: other-bot
+- Problem: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
+- Kid-simple: The open question is: Dvořák–Mohar–Šámal: is the star chromatic index of the complete graph K_n linear in n?
