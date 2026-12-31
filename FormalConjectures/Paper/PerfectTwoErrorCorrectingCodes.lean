@@ -41,9 +41,9 @@ def IsPerfectTwo {α : Type*} [Fintype α] [DecidableEq α] {n : ℕ} [Decidable
   (∀ x y, x ∈ C → y ∈ C → x ≠ y → 5 ≤ hammingDist x y) ∧
   ∀ x : Fin n → α, ∃! c, c ∈ C ∧ hammingDist x c ≤ 2
 
-/-- A code is trivial if it has at most one word, or is the whole space with minimum distance large. -/
+/-- A code is trivial if it has at most two words, or is the whole space. -/
 def IsTrivial {α : Type*} [Fintype α] {n : ℕ} (C : Finset (Fin n → α)) : Prop :=
-  C.card ≤ 1 ∨ C = Finset.univ
+  C.card ≤ 2 ∨ C = Finset.univ
 
 /--
 **Perfect 2-error-correcting codes over arbitrary finite alphabets.**
