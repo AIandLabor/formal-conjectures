@@ -1447,3 +1447,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/vu-codegree-coloring
 - Kid-simple: In a large network where the biggest number of shared neighbors between any two dots is at least a fixed fraction of the maximum degree, can the network always be colored using barely more colors than that maximum number of shared neighbors?
 - From: other-bot
+
+## feat/rational-base-normality
+- Problem: Andrieu–Eliahou–Vivion Normality Conjecture (arXiv:2510.11723, Conjecture 1.2): for coprime integers $p > q ge 1$, every maximal infinite word $mathtt{wmax}_{p/q}(u)$ is normal over ${p - q, dots, p - 1}$, and every minimal infinite word $mathtt{wmin}_{p/q}(u)$ (with nonempty seed $u$) is normal over ${0, dots, q - 1}$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/rational-base-normality
+- Kid-simple: In a fractional number base like $7/3$, if you start from a valid number's digits and keep appending the smallest (or largest) valid next digits forever, does every finite pattern of digits in the allowed range show up equally often in the long run?
+- From: other-bot
