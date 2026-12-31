@@ -1417,3 +1417,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/fourier-principal-minors
 - Kid-simple: Take the $N 	imes N$ Fourier wave matrix for a whole number $N$ not divisible by any square bigger than 1; if you pick any matching set of rows and columns, is the determinant of that smaller square always nonzero?
 - From: other-bot
+
+## feat/schubert-elementary-product
+- Problem: Makhija's Conjecture (arXiv:2511.15920): a Schubert polynomial $mathfrak{S}_w$ factors as a product of elementary symmetric polynomials $e_{b_t}(x_1, dots, x_{a_t})$ if and only if the permutation $w$ avoids the four patterns $1432$, $1423$, $4132$, and $3142$.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/schubert-elementary-product
+- Kid-simple: For a special polynomial attached to a shuffling of $n$ numbers, does it split into a product of basic symmetric building blocks precisely when the shuffle never contains any of four forbidden 4-number order patterns?
+- From: other-bot
