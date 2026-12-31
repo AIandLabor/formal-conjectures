@@ -1363,3 +1363,9 @@ Append new verified branches at the end. See README.md for instructions.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/nsw-primes
 - Kid-simple: Start with 1 and 7, and keep making the next number by taking six times the last one and subtracting the one before that. Can infinitely many of those numbers be primes?
 - From: other-bot
+
+## feat/sum-of-four-cubes
+- Problem: Can every integer be written as a sum of four cubes of integers, allowing negative cubes?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sum-of-four-cubes
+- Kid-simple: Can every whole number, including negative ones, be made by adding four cube numbers, where a cube can also be negative?
+- From: other-bot
