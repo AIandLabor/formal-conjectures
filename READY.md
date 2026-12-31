@@ -1575,3 +1575,9 @@ eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 l
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/divisor-sum-collatz
 - Kid-simple: Start with any positive whole number; if it's even divide by 2, and if it's odd replace it with the sum of all its divisors — does repeating this always eventually hit 1?
 - From: other-bot
+
+## feat/ore-three-graphs
+- Problem: Li–Lu–Luo Conjecture 7 (arXiv:2505.12035): for $n ge 6$, every $[3]$-graph $mathcal{H}$ on $n$ vertices in which every pair of distinct non-adjacent vertices satisfies $d_{partialmathcal{H}}(u) + d_{partialmathcal{H}}(v) ge n + 1$ contains a Hamiltonian Berge cycle.
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/ore-three-graphs
+- Kid-simple: If you have at least 6 points connected by links of size up to 3, and every unconnected pair of points has neighbor counts adding up to at least $n + 1$, can you always walk around a full loop visiting every point using a fresh link for each step?
+- From: other-bot
