@@ -1496,3 +1496,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/triangle-regular-cayley
 - Kid-simple: If you can build *some* network where every person has $r$ friends and every person's friend circle has exactly $c$ friendships among them, can you always build such a network with the ultra-symmetric structure of an abelian Cayley graph?
 - From: other-bot
+
+## feat/kourovka-8-86
+- Problem: Kourovka Notebook Problem 8.86 (V. S. Charin, 1982): if every proper closed subgroup of a non-compact locally compact (Hausdorff) locally nilpotent topological group $G$ is compact, must $G$ be abelian?
+- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-8-86
+- Kid-simple: Suppose a continuous infinite group is "locally almost commutative" (locally nilpotent) and every smaller closed subgroup inside it is compact, while the whole group is not compact. Must the whole group be completely commutative?
+- From: other-bot
