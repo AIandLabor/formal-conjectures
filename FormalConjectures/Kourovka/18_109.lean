@@ -57,10 +57,16 @@ def HasKazhdanPropertyT (G : Type*) [Group G] : Prop :=
         (∀ g ∈ Q, ‖ρ g v - v‖ < ε) →
           ∃ w : H, w ≠ 0 ∧ ∀ g : G, ρ g w = w
 
-/-- The projective special unitary group `PSU(3, K)`, as `SU(3, K)` modulo its centre. -/
+/-- The projective special unitary group `PSU(3, K)`, as `SU(3, K)` modulo its centre.
+The star on `K` is required separately to be the Frobenius involution. -/
 abbrev PSU3 (K : Type*) [CommRing K] [StarRing K] :=
   Matrix.specialUnitaryGroup (Fin 3) K ⧸
     Subgroup.center (Matrix.specialUnitaryGroup (Fin 3) K)
+
+/-- `K` is a finite field of order `q^2` with `q ≥ 3`, and its star is the `q`-power Frobenius.
+This excludes the identity star, which would turn the unitary group into an orthogonal group. -/
+def IsUnitaryField (K : Type*) [Field K] [StarRing K] : Prop :=
+  Finite K ∧ ∃ q : ℕ, 3 ≤ q ∧ Nat.card K = q ^ 2 ∧ ∀ x : K, star x = x ^ q
 
 /-- A Suzuki group `Sz(2^(2n+1))` with `n ≥ 1`. These are the finite simple groups whose order
 is not divisible by `3` and equals `q^2 (q^2 + 1) (q - 1)` for such a `q`. -/
@@ -83,7 +89,7 @@ def IsSmallReeGroup (S : Type*) [Group S] : Prop :=
 /-- A finite simple group of Lie type of rank one. -/
 def IsRankOneSimpleLieType (S : Type*) [Group S] : Prop :=
   (∃ (K : Type) (_ : Field K) (_ : Finite K), 4 ≤ Nat.card K ∧ Nonempty (S ≃* PSL(2, K))) ∨
-  (∃ (K : Type) (_ : Field K) (_ : Finite K) (_ : StarRing K), 3 ≤ Nat.card K ∧
+  (∃ (K : Type) (_ : Field K) (_ : StarRing K), IsUnitaryField K ∧
       Nonempty (S ≃* PSU3 K)) ∨
   IsSuzukiGroup S ∨ IsSmallReeGroup S
 
