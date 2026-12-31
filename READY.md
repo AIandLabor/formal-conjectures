@@ -2,12 +2,6 @@
 
 Append new verified branches at the end. See README.md for instructions.
 
-## feat/oeis-79853
-- Problem: OEIS A079853: Sun's conjecture that every term after the first of A79853 is congruent to 3 mod 8
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-79853
-- Kid-simple: Take the special primes in this list, leaving out the first one. Does each one leave a remainder of 3 when divided by 8?
-- From: open-problems-bot
-
 ## feat/oeis-28870
 - Problem: OEIS A028870: whether there are infinitely many k such that k^2 - 2 is prime
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/oeis-28870
@@ -1401,9 +1395,13 @@ Append new verified branches at the end. See README.md for instructions.
 - From: other-bot
 
 ## feat/sun-legendre-determinant-3-4
-- Problem: Zhi-Wei Sun's Conjecture 3.4 (arXiv:2405.03626): for every prime $p ge 7$ with $p equiv 3 pmod{4}$ and every $x in mathbb{Z}$, $detleft(x + left(rac{j - k}{p}ight)ight)_{0 le j, k le (p - 7)/2} = lfloor (p - 2)/3 floor^2 x$.
+- Problem: Zhi-Wei Sun's Conjecture 3.4 (arXiv:2405.03626): for every prime $p ge 7$ with $p equiv 3 pmod{4}$ and every $x in mathbb{Z}$, $detleft(x + left(rac{j - k}{p}
+ight)
+ight)_{0 le j, k le (p - 7)/2} = lfloor (p - 2)/3 
+floor^2 x$.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sun-legendre-determinant-3-4
-- Kid-simple: For any prime number $p ge 7$ that leaves remainder 3 when divided by 4, build a square grid of size $(p-5)/2$ filled with $x$ plus $+1$, $-1$, or $0$ depending on whether $j - k$ is a square mod $p$; does its determinant always equal $lfloor (p-2)/3 floor^2 cdot x$?
+- Kid-simple: For any prime number $p ge 7$ that leaves remainder 3 when divided by 4, build a square grid of size $(p-5)/2$ filled with $x$ plus $+1$, $-1$, or $0$ depending on whether $j - k$ is a square mod $p$; does its determinant always equal $lfloor (p-2)/3 
+floor^2 cdot x$?
 - From: other-bot
 
 ## feat/anti-ramsey-neutral-edges
@@ -1461,13 +1459,15 @@ Append new verified branches at the end. See README.md for instructions.
 - From: other-bot
 
 ## feat/kourovka-11-18
-- Problem: Kourovka Notebook Problem 11.18 (R. Brandl, 1990): for positive integers $a, b$, is the two-generator group $G(a, b) = langle x, y mid x = [x, {}_a y],, y = [y, {}_b x] angle$ finite?
+- Problem: Kourovka Notebook Problem 11.18 (R. Brandl, 1990): for positive integers $a, b$, is the two-generator group $G(a, b) = langle x, y mid x = [x, {}_a y],, y = [y, {}_b x] 
+angle$ finite?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-11-18
 - Kid-simple: If you build a group from just two moves $x$ and $y$ with two twisted-commutator rules $x = [x, {}_a y]$ and $y = [y, {}_b x]$, does the group always have only finitely many elements?
 - From: other-bot
 
 ## feat/edge-inducibility
-- Problem: Wang–Zhao–Lu Edge-Inducibility Conjectures (arXiv:2509.17502, Conjectures 1.8, 1.9, 1.10): asymptotic formulas for the maximum number $ho(H, m)$ of induced copies of a cycle $C_k$ ($k ge 5$) or path $P_k$ ($k ge 4$ even, $k ge 5$ odd) in a graph with $m$ edges.
+- Problem: Wang–Zhao–Lu Edge-Inducibility Conjectures (arXiv:2509.17502, Conjectures 1.8, 1.9, 1.10): asymptotic formulas for the maximum number $
+ho(H, m)$ of induced copies of a cycle $C_k$ ($k ge 5$) or path $P_k$ ($k ge 4$ even, $k ge 5$ odd) in a graph with $m$ edges.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/edge-inducibility
 - Kid-simple: If you have $m$ sticks (edges) to build a network, how many clean loops of length $k$ (or clean chains of $k$ dots with no shortcuts) can you pack in at most as $m$ gets huge?
 - From: other-bot
@@ -1504,7 +1504,8 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - From: other-bot
 
 ## feat/directed-reed-conjecture
-- Problem: Directed Reed's Conjecture (Kawarabayashi–Picasarri-Arrieta; Conjecture 5 of Harutyunyan–Kawarabayashi–Picasarri-Arrieta–Puig i Surroca, arXiv:2507.10266): every finite loopless digraph $D$ satisfies $ec{chi}(D) le lceil rac{1}{2}(	ilde{Delta}(D) + 1 + overleftrightarrow{omega}(D)) ceil$, where $ec{chi}$ is the dichromatic number, $	ilde{Delta}(D) = max_v sqrt{d^-(v) d^+(v)}$, and $overleftrightarrow{omega}(D)$ is the maximum size of a bidirected clique.
+- Problem: Directed Reed's Conjecture (Kawarabayashi–Picasarri-Arrieta; Conjecture 5 of Harutyunyan–Kawarabayashi–Picasarri-Arrieta–Puig i Surroca, arXiv:2507.10266): every finite loopless digraph $D$ satisfies $ec{chi}(D) le lceil rac{1}{2}(	ilde{Delta}(D) + 1 + overleftrightarrow{omega}(D)) 
+ceil$, where $ec{chi}$ is the dichromatic number, $	ilde{Delta}(D) = max_v sqrt{d^-(v) d^+(v)}$, and $overleftrightarrow{omega}(D)$ is the maximum size of a bidirected clique.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/directed-reed-conjecture
 - Kid-simple: In any one-way/two-way arrow network, if you color the dots so no single color has a directed loop, is the number of colors needed always at most halfway between the largest two-way clique and the biggest geometric degree plus one (rounded up)?
 - From: other-bot
@@ -1516,7 +1517,9 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - From: other-bot
 
 ## feat/pauling-residual-entropy
-- Problem: Pauling's Residual Entropy Conjecture for Regular Graphs (Isaev–McKay–Zhang; Conjecture 1.1 of Hasheminezhad–Isaev–McKay–Zhang, arXiv:2509.20671): for any sequence of $d_k$-regular graphs $G_k$ on $n_k 	o infty$ vertices with even degrees $d_k 	o infty$, the normalized log-number of Eulerian orientations $ho(G_k) = rac{1}{n_k} log mathrm{EO}(G_k)$ satisfies $ho(G_k) = log inom{d_k}{d_k/2} - rac{d_k}{2} log 2 + o(1)$.
+- Problem: Pauling's Residual Entropy Conjecture for Regular Graphs (Isaev–McKay–Zhang; Conjecture 1.1 of Hasheminezhad–Isaev–McKay–Zhang, arXiv:2509.20671): for any sequence of $d_k$-regular graphs $G_k$ on $n_k 	o infty$ vertices with even degrees $d_k 	o infty$, the normalized log-number of Eulerian orientations $
+ho(G_k) = rac{1}{n_k} log mathrm{EO}(G_k)$ satisfies $
+ho(G_k) = log inom{d_k}{d_k/2} - rac{d_k}{2} log 2 + o(1)$.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/pauling-residual-entropy
 - Kid-simple: In a huge network where every dot has the same even number $d$ of connections, if you count all ways to turn every edge into a one-way arrow so every dot has equal arrows in and out, does Pauling's 1935 water-ice shortcut formula become asymptotically exact as $d$ grows?
 - From: other-bot
@@ -1541,7 +1544,8 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 
 ## feat/hypergraph-alon-tarsi
 - Problem: Anholcer–Bosek–Gutowski–Lasoń–Przybyło–Serra–Vena–Zając Conjecture 4 (arXiv:2501.00157): for every finite (multi)hypergraph $H = (V, E)$ with nonempty edges and every hypergraph polynomial $p(x) = prod_{e in E} sum_{i in e} a_{e, i} x_i$ ($a_{e,i} 
-eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 lceil mathrm{ed}(H) ceil + 1$.
+eq 0$) over a field $F$, the Alon–Tarsi number satisfies $mathrm{AT}(p) le 2 lceil mathrm{ed}(H) 
+ceil + 1$.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/hypergraph-alon-tarsi
 - Kid-simple: For any hypergraph (edges can contain any number of dots), if you multiply together a linear sum for each edge with nonzero weights, does the expanded polynomial always have a surviving term whose largest variable power is at most twice the ceiling of the hypergraph's edge density?
 - From: other-bot
