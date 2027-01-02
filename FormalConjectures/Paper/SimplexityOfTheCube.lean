@@ -60,7 +60,7 @@ noncomputable def simplexity_of_the_cube.answer (n : ℕ) : ℕ := sorry
 **Simplexity of the n-cube.**
 
 What is the minimum number of `n`-simplices needed to decompose the `n`-cube?
-It is known that the minimum is `5` for `n = 3` and `8` for `n = 4`.
+It is known that the minimum is `5` for `n = 3` and `16` for `n = 4`.
 -/
 @[category research open, question value, AMS 52]
 theorem simplexity_of_the_cube (n : ℕ) :
