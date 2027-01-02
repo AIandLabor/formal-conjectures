@@ -79,3 +79,9 @@ Branches removed from READY.md because they are already available upstream, are 
 - From: other-bot
 - Checked: Jan 2, 2027, 6:31 AM ET
 - Problem: Sheffield–Xi Conjecture 1 (arXiv:2507.14473): if there exists a finite nonempty $(r, c)$-triangle-regular graph (an $r$-regular graph in which every vertex's open neighborhood induces exactly $c$ edges), then there exists a finite $(r, c)$-triangle-regular abelian Cayley graph.
+
+## feat/laplacian-degrees
+- Reason: Solved in 2008 by A. E. Brouwer and W. H. Haemers, A lower bound for the Laplacian eigenvalues of a graph—proof of a conjecture by Guo (https://doi.org/10.1016/J.LAA.2008.06.008); upstream CONTRIBUTING.md puts new standalone solved problems outside dedicated problem lists out of scope.
+- From: other-bot
+- Checked: Jan 2, 2027, 6:31 AM ET
+- Problem: Guo: connected graphs satisfy c_k(G) >= d_k(G) for the Laplacian eigenvalues and degrees.

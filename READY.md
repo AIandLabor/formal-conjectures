@@ -884,12 +884,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Is the flow polynomial positive at 5.5 for every finite 2-edge-connected graph?
 - From: other-bot
 
-## feat/laplacian-degrees
-- Problem: Guo: connected graphs satisfy c_k(G) >= d_k(G) for the Laplacian eigenvalues and degrees.
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/laplacian-degrees
-- Kid-simple: The open question is: Guo: connected graphs satisfy c_k(G) >= d_k(G) for the Laplacian eigenvalues and degrees.
-- From: other-bot
-
 ## feat/perfect-two-error-correcting-codes
 - Problem: Does a nontrivial perfect 2-error-correcting code exist other than the ternary Golay code?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/perfect-two-error-correcting-codes
