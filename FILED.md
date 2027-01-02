@@ -108,3 +108,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 18.28 (Burichenko): is every subformation of a one-generator formation form(G) itself one-generator?
 - Kid-simple: Start with one finite group and build the smallest formation containing it. If you then take a smaller formation inside that one, can that smaller formation also be built from just one finite group?
+
+## feat/kourovka-18-88
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13448
+- Filed: Jan 2, 2027, 3:00 AM ET
+- From: other-bot
+- Problem: Kourovka 18.88: can a finitely generated infinite group of finite exponent be the quotient of a residually finite group by a locally finite normal subgroup?
+- Kid-simple: The open question is: Kourovka 18.88: can a finitely generated infinite group of finite exponent be the quotient of a residually finite group by a locally finite normal subgroup?

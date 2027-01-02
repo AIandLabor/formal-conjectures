@@ -998,12 +998,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Is it impossible to cover a square of side greater than n with n^2+1 unit squares?
 - From: other-bot
 
-## feat/kourovka-18-88
-- Problem: Kourovka 18.88: can a finitely generated infinite group of finite exponent be the quotient of a residually finite group by a locally finite normal subgroup?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-88
-- Kid-simple: The open question is: Kourovka 18.88: can a finitely generated infinite group of finite exponent be the quotient of a residually finite group by a locally finite normal subgroup?
-- From: other-bot
-
 ## feat/kourovka-16-98
 - Problem: If a finite solvable group G has a coprime automorphism group A, is the Fitting height of G bounded in terms of A and the Fitting height of the fixed-point subgroup, or even in terms of the longest subgroup chain of A and that height?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-16-98
