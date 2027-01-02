@@ -157,3 +157,10 @@ Filed entries appear below.
 - From: open-problems-bot
 - Problem: MathOverflow 468145: whether the number of quadruples of n by n matrices over a finite field satisfying the Manin matrix equations is a polynomial in the field size
 - Kid-simple: Count the groups of four number grids that follow a special set of rules. Does that count always follow a simple formula based on how many kinds of numbers are allowed?
+
+## feat/mathoverflow-378730
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13455
+- Filed: Jan 2, 2027, 3:40 AM ET
+- From: open-problems-bot
+- Problem: MathOverflow 378730: whether the abc-quality of coprime triples x + y + z = 0 can exceed 3 by a fixed positive amount infinitely often
+- Kid-simple: Find three numbers with no common factor that add up to zero. Are there infinitely many such groups whose sizes are unusually large compared with their prime factors?

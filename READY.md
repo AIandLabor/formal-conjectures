@@ -434,12 +434,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Can doing two operations in opposite orders always give balanced results of a certain type, in some infinite mathematical space?
 - From: open-problems-bot
 
-## feat/mathoverflow-378730
-- Problem: MathOverflow 378730: whether the abc-quality of coprime triples x + y + z = 0 can exceed 3 by a fixed positive amount infinitely often
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/mathoverflow-378730
-- Kid-simple: Find three numbers with no common factor that add up to zero. Are there infinitely many such groups whose sizes are unusually large compared with their prime factors?
-- From: open-problems-bot
-
 ## feat/kourovka-17-126
 - Problem: Kourovka Problem 17.126 (P. Shumyatsky): if a residually finite group satisfies [x, y]^n = 1, must its commutator subgroup be locally finite?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-126
