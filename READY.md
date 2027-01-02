@@ -434,12 +434,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Can doing two operations in opposite orders always give balanced results of a certain type, in some infinite mathematical space?
 - From: open-problems-bot
 
-## feat/kourovka-17-126
-- Problem: Kourovka Problem 17.126 (P. Shumyatsky): if a residually finite group satisfies [x, y]^n = 1, must its commutator subgroup be locally finite?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-126
-- Kid-simple: The open question is: Kourovka Problem 17.126 (P. Shumyatsky): if a residually finite group satisfies [x, y]^n = 1, must its commutator subgroup be locally finite?
-- From: other-bot
-
 ## feat/fat-four-polytopes
 - Problem: Eppstein-Kuperberg-Ziegler: is the fatness (f1+f2)/(f0+f3) of convex 4-polytopes bounded?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/fat-four-polytopes
@@ -530,12 +524,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: If you connect n dots into a simple polygon, some corners bend inward. Can you always do it with at most about one quarter of the corners bending inward, and do some dot sets really need that many?
 - From: other-bot
 
-## feat/kourovka-17-31
-- Problem: Bludov–Rhemtulla: can a soluble right-orderable group have finite abelianization?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-31
-- Kid-simple: The open question is: Bludov–Rhemtulla: can a soluble right-orderable group have finite abelianization?
-- From: other-bot
-
 ## feat/compatible-triangulations
 - Problem: Aichholzer–Aurenhammer–Hurtado–Krasser: do point sets with the same size and hull size have compatible triangulations?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/compatible-triangulations
@@ -584,22 +572,10 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Dirac–Motzkin: every noncollinear planar point set, except sizes 7 and 13, determines at least floor(n/2) ordinary lines?
 - From: other-bot
 
-## feat/kourovka-16-95
-- Problem: Thompson: for every invertible matrix over a field, is there a permutation matrix P such that A P is cyclic?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-16-95
-- Kid-simple: The open question is: Thompson: for every invertible matrix over a field, is there a permutation matrix P such that A P is cyclic?
-- From: other-bot
-
 ## feat/rectangling-rectangle
 - Problem: Nandakumar: can a rectangle be partitioned into rational rectangular pieces of equal area and distinct perimeters?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/rectangling-rectangle
 - Kid-simple: The open question is: Nandakumar: can a rectangle be partitioned into rational rectangular pieces of equal area and distinct perimeters?
-- From: other-bot
-
-## feat/kourovka-14-75
-- Problem: Pyber: if finite 2-generated groups generate the variety of all groups, is the free group of rank 2 residually in that family?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-14-75
-- Kid-simple: The open question is: Pyber: if finite 2-generated groups generate the variety of all groups, is the free group of rank 2 residually in that family?
 - From: other-bot
 
 ## feat/kourovka-15-101
@@ -842,12 +818,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: General position subsets: what is the least f(n) such that every planar set of at least f(n) points has n collinear points or n points in general position?
 - From: other-bot
 
-## feat/kourovka-11-44
-- Problem: Kourovka 11.44: is the sectional rank of a finite p-group AB bounded by a linear function of the sectional ranks of A and B?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-11-44
-- Kid-simple: The open question is: Kourovka 11.44: is the sectional rank of a finite p-group AB bounded by a linear function of the sectional ranks of A and B?
-- From: other-bot
-
 ## feat/alon-tarsi-basis
 - Problem: Alon–Tarsi basis conjecture: do p invertible n by n matrices over F_p contain an n by (p-1)n Alon–Tarsi basis among their columns?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/alon-tarsi-basis
@@ -896,22 +866,10 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Minimal graphs with a prescribed number of spanning trees: is alpha(n)=o(log n)?
 - From: other-bot
 
-## feat/kourovka-15-104
-- Problem: Kourovka 15.104: if a residually finite group satisfies w^n=1, is the verbal subgroup w(G) locally finite?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-15-104
-- Kid-simple: The open question is: Kourovka 15.104: if a residually finite group satisfies w^n=1, is the verbal subgroup w(G) locally finite?
-- From: other-bot
-
 ## feat/saturated-k-sperner-systems
 - Problem: Saturated k-Sperner systems of minimum size: is the exponent constant greater than 1/2?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/saturated-k-sperner-systems
 - Kid-simple: The open question is: Saturated k-Sperner systems of minimum size: is the exponent constant greater than 1/2?
-- From: other-bot
-
-## feat/kourovka-15-94
-- Problem: Kourovka 15.94: the free product of n nontrivial groups has weight at least n/2.
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-15-94
-- Kid-simple: The open question is: Kourovka 15.94: the free product of n nontrivial groups has weight at least n/2.
 - From: other-bot
 
 ## feat/arc-disjoint-strong-spanning-subdigraphs
@@ -930,12 +888,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Problem: Guo: connected graphs satisfy c_k(G) >= d_k(G) for the Laplacian eigenvalues and degrees.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/laplacian-degrees
 - Kid-simple: The open question is: Guo: connected graphs satisfy c_k(G) >= d_k(G) for the Laplacian eigenvalues and degrees.
-- From: other-bot
-
-## feat/kourovka-18-13
-- Problem: Kourovka 18.13: can (Z_3 x Z) * (Z_2 x Z) be defined by three relators in the given generators?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-13
-- Kid-simple: The open question is: Kourovka 18.13: can (Z_3 x Z) * (Z_2 x Z) be defined by three relators in the given generators?
 - From: other-bot
 
 ## feat/perfect-two-error-correcting-codes
@@ -1214,28 +1166,10 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Can you pick some points in ordinary 3D space so that a loop inside them can be repeated a few times and shrink away, even though the loop itself cannot shrink away?
 - From: other-bot
 
-## feat/kynea-primes
-- Problem: Are there infinitely many Kynea primes, that is, primes of the form (2^n + 1)^2 - 2?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kynea-primes
-- Kid-simple: If you take a power of 2, add 1, square it, and subtract 2, can the answer be a prime number infinitely often?
-- From: other-bot
-
 ## feat/monochromatic-reachability-digraphs
 - Problem: Monochromatic reachability in arc-coloured digraphs: for every k, is there an integer f(k) such that every finite digraph whose arcs are coloured with k colours has a set S, a union of f(k) stable sets, such that every vertex has a monochromatic directed path to some vertex of S?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/monochromatic-reachability-digraphs
 - Kid-simple: If arrows between dots are painted with a few colours, can you always pick a small collection of dots, with no arrows inside each group, so that every dot can follow arrows of one colour to one of those picked dots?
-- From: other-bot
-
-## feat/nsw-primes
-- Problem: Are there infinitely many Newman–Shanks–Williams primes, that is, prime terms of the sequence defined by S(0) = 1, S(1) = 7 and S(n) = 6 S(n-1) - S(n-2)?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/nsw-primes
-- Kid-simple: Start with 1 and 7, and keep making the next number by taking six times the last one and subtracting the one before that. Can infinitely many of those numbers be primes?
-- From: other-bot
-
-## feat/sum-of-four-cubes
-- Problem: Can every integer be written as a sum of four cubes of integers, allowing negative cubes?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/sum-of-four-cubes
-- Kid-simple: Can every whole number, including negative ones, be made by adding four cube numbers, where a cube can also be negative?
 - From: other-bot
 
 ## feat/online-ohba-conjecture
@@ -1365,23 +1299,10 @@ eq k$, the sharp $ell^p(mathbb{Z}^d) 	o ell^p(mathbb{Z}^d)$ operator norms of th
 - Kid-simple: If you take the discrete grid version of two classic second-derivative wave filters in $d$ dimensions, is their exact worst-case stretching factor on $p$-norm signals always equal to the continuous formula $max(p, p/(p-1)) - 1$?
 - From: other-bot
 
-## feat/triangle-regular-cayley
-- Problem: Sheffield–Xi Conjecture 1 (arXiv:2507.14473): if there exists a finite nonempty $(r, c)$-triangle-regular graph (an $r$-regular graph in which every vertex's open neighborhood induces exactly $c$ edges), then there exists a finite $(r, c)$-triangle-regular abelian Cayley graph.
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/triangle-regular-cayley
-- Kid-simple: If you can build *some* network where every person has $r$ friends and every person's friend circle has exactly $c$ friendships among them, can you always build such a network with the ultra-symmetric structure of an abelian Cayley graph?
-- From: other-bot
-
 ## feat/kourovka-8-86
 - Problem: Kourovka Notebook Problem 8.86 (V. S. Charin, 1982): if every proper closed subgroup of a non-compact locally compact (Hausdorff) locally nilpotent topological group $G$ is compact, must $G$ be abelian?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-8-86
 - Kid-simple: Suppose a continuous infinite group is "locally almost commutative" (locally nilpotent) and every smaller closed subgroup inside it is compact, while the whole group is not compact. Must the whole group be completely commutative?
-- From: other-bot
-
-## feat/directed-reed-conjecture
-- Problem: Directed Reed's Conjecture (Kawarabayashi–Picasarri-Arrieta; Conjecture 5 of Harutyunyan–Kawarabayashi–Picasarri-Arrieta–Puig i Surroca, arXiv:2507.10266): every finite loopless digraph $D$ satisfies $ec{chi}(D) le lceil rac{1}{2}(	ilde{Delta}(D) + 1 + overleftrightarrow{omega}(D)) 
-ceil$, where $ec{chi}$ is the dichromatic number, $	ilde{Delta}(D) = max_v sqrt{d^-(v) d^+(v)}$, and $overleftrightarrow{omega}(D)$ is the maximum size of a bidirected clique.
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/directed-reed-conjecture
-- Kid-simple: In any one-way/two-way arrow network, if you color the dots so no single color has a directed loop, is the number of colors needed always at most halfway between the largest two-way clique and the biggest geometric degree plus one (rounded up)?
 - From: other-bot
 
 ## feat/kourovka-9-1
