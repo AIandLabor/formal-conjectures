@@ -87,3 +87,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 19.71: can a nondiscrete compactly generated topologically simple tdlc group have every element normalize a compact open subgroup?
 - Kid-simple: The open question is: Kourovka 19.71: can a nondiscrete compactly generated topologically simple tdlc group have every element normalize a compact open subgroup?
+
+## feat/kourovka-20-112
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13445
+- Filed: Jan 2, 2027, 2:51 AM ET
+- From: other-bot
+- Problem: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?
+- Kid-simple: The open question is: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?

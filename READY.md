@@ -1088,12 +1088,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Kourovka 14.28: is every soluble Fitting formation with Kegel property saturated?
 - From: other-bot
 
-## feat/kourovka-20-112
-- Problem: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-20-112
-- Kid-simple: The open question is: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?
-- From: other-bot
-
 ## feat/kourovka-14-29
 - Problem: Kourovka 14.29: is there a soluble Fitting class that is not a formation and whose radicals satisfy A_F ∩ B_F ⊆ G_F whenever a finite soluble group is G = AB?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-14-29
