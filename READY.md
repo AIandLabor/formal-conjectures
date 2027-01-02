@@ -710,12 +710,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: TOPP 61: is the maximum number of lines tangent to exactly four of n unit balls in R^3, and missing the others, Omega(n^3)?
 - From: other-bot
 
-## feat/kourovka-19-71
-- Problem: Kourovka 19.71: can a nondiscrete compactly generated topologically simple tdlc group have every element normalize a compact open subgroup?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-71
-- Kid-simple: The open question is: Kourovka 19.71: can a nondiscrete compactly generated topologically simple tdlc group have every element normalize a compact open subgroup?
-- From: other-bot
-
 ## feat/vertex-pi-floodlights
 - Problem: TOPP 23: how many inward-facing pi-floodlights at vertices are always sufficient to illuminate any polygon of n vertices?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/vertex-pi-floodlights
