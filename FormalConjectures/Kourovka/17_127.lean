@@ -54,13 +54,13 @@ Must such a group have a normal series of `n`-bounded length with nilpotent fact
 -/
 @[category research open, question, AMS 20]
 theorem kourovka_17_127 :
-    ∀ p n d : ℕ, p.Prime →
-      ∃ ℓ c : ℕ,
+    ∀ n : ℕ, ∃ ℓ : ℕ, ∀ p d : ℕ, p.Prime →
+      ∃ c : ℕ,
         ∀ (G : Type) (_ : Group G) (_ : Finite G),
           Group.IsSolvable G →
           Subgroup.derivedSeries G d = ⊥ →
           ∀ A : Subgroup (MulAut G),
-            IsMulCommutative A ∧ ∀ a : A, a ^ p = 1 →
+            (IsMulCommutative A ∧ ∀ a : A, a ^ p = 1) →
             Nat.card A = p ^ n →
             FixedPointFree A →
               HasBoundedNilpotentSeries G ℓ c := by
