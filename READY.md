@@ -1244,12 +1244,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Kourovka 19.19: a finite basic primitive permutation group without the road closure property either has a proper subgroup of index at most 3 or is almost simple.
 - From: other-bot
 
-## feat/kourovka-20-108c
-- Problem: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-20-108c
-- Kid-simple: The open question is: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
-- From: other-bot
-
 ## feat/hoffmann-ostenhof-3-edge-coloring
 - Problem: Hoffmann-Ostenhof: if a connected cubic graph on more than two vertices is 3-edge-colorable, then some edge can be removed so that the cubic graph obtained by smoothing the two degree-2 vertices is still 3-edge-colorable.
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/hoffmann-ostenhof-3-edge-coloring

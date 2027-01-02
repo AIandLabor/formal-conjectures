@@ -94,3 +94,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?
 - Kid-simple: The open question is: Kourovka 20.112: if F is a hereditary saturated formation, must the class w* F of finite groups whose Sylow normalizers are F-subnormal be saturated?
+
+## feat/kourovka-20-108c
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13446
+- Filed: Jan 2, 2027, 2:54 AM ET
+- From: other-bot
+- Problem: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
+- Kid-simple: The open question is: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
