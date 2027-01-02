@@ -404,12 +404,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: Among numbers with the same number of digits, find those closest to a special value involving the golden ratio. Are all of them divisible by 3 and built from the same primes?
 - From: open-problems-bot
 
-## feat/mathoverflow-468145
-- Problem: MathOverflow 468145: whether the number of quadruples of n by n matrices over a finite field satisfying the Manin matrix equations is a polynomial in the field size
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/mathoverflow-468145
-- Kid-simple: Count the groups of four number grids that follow a special set of rules. Does that count always follow a simple formula based on how many kinds of numbers are allowed?
-- From: open-problems-bot
-
 ## feat/mathoverflow-83262
 - Problem: MathOverflow 83262: whether there is a Banach space isomorphic to its cube of direct sums but whose square is isomorphic to its cube while the space itself is not isomorphic to its square
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/mathoverflow-83262
