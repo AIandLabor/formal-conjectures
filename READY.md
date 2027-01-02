@@ -1112,12 +1112,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Kourovka 11.117: does every finite non-soluble group have an injector for every non-empty soluble Fitting class?
 - From: other-bot
 
-## feat/kourovka-17-123
-- Problem: Kourovka 17.123: do there exist finite groups with the same element orders, only finitely many groups with those orders, and no non-abelian composition factor of either isomorphic to a section of the other?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-123
-- Kid-simple: The open question is: Kourovka 17.123: do there exist finite groups with the same element orders, only finitely many groups with those orders, and no non-abelian composition factor of either isomorphic to a section of the other?
-- From: other-bot
-
 ## feat/grundy-game-periodicity
 - Problem: Grundy's game: is the Sprague-Grundy nim-sequence eventually periodic?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/grundy-game-periodicity
