@@ -902,12 +902,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Saturation in the hypercube: what is the saturation number of cycles of length 2ℓ in the d-dimensional hypercube?
 - From: other-bot
 
-## feat/kourovka-18-106
-- Problem: Kourovka 18.106: for p=2 or 3, does Flavell's maximal invariant p-subgroup contain a nontrivial characteristic subgroup normal in G?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-106
-- Kid-simple: The open question is: Kourovka 18.106: for p=2 or 3, does Flavell's maximal invariant p-subgroup contain a nontrivial characteristic subgroup normal in G?
-- From: other-bot
-
 ## feat/partitioning-the-projective-plane
 - Problem: Partitioning the projective plane: if it is partitioned into four weakly octahedral sets, must each be octahedral?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/partitioning-the-projective-plane
