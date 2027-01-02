@@ -71,9 +71,9 @@ def IsSubformationOfForm (G : FiniteGrp) (F : GroupClass) : Prop :=
 def SameClass (F H : GroupClass) : Prop :=
   ∀ K : FiniteGrp, F.mem K ↔ H.mem K
 
-/-- Elementary abelian `p`-group: abelian of exponent `p`, for a prime `p`. -/
-def IsElementaryAbelianP (G : Type*) [Group G] : Prop :=
-  ∃ p : ℕ, p.Prime ∧ (∀ x y : G, x * y = y * x) ∧ ∀ x : G, x ^ p = 1
+/-- Elementary abelian `p`-group for the given `p`: abelian and every element satisfies `x ^ p = 1`. -/
+def IsElementaryAbelianP (p : ℕ) (G : Type*) [Group G] : Prop :=
+  (∀ x y : G, x * y = y * x) ∧ ∀ x : G, x ^ p = 1
 
 /-- A nontrivial normal subgroup with no normal subgroup strictly between it and the trivial subgroup. -/
 def IsMinimalNormal {G : Type*} [Group G] (N : Subgroup G) : Prop :=
@@ -83,15 +83,17 @@ def IsMinimalNormal {G : Type*} [Group G] (N : Subgroup G) : Prop :=
 **Kourovka 18.26.**
 
 If a finite group has a normal series with the stated elementary abelian and
-`A_5 × A_5` factors, does the formation it generates have only finitely many subformations?
+`A_5 × A_5` factors, where both elementary abelian factors are for the same prime,
+does the formation it generates have only finitely many subformations?
 -/
 @[category research open, question, AMS 20]
 theorem kourovka_18_26 :
     ∀ G : FiniteGrp,
-      (∃ G1 G2 : Subgroup G.carrier,
+      (∃ (p : ℕ) (G1 G2 : Subgroup G.carrier),
+        p.Prime ∧
         G1.Normal ∧ G2.Normal ∧ ⊥ < G1 ∧ G1 < G2 ∧ G2 < ⊤ ∧
-        IsElementaryAbelianP G1 ∧
-        (∃ h : G1.Normal, haveI := h; IsElementaryAbelianP (G2 ⧸ G1.subgroupOf G2)) ∧
+        IsElementaryAbelianP p G1 ∧
+        (∃ h : G1.Normal, haveI := h; IsElementaryAbelianP p (G2 ⧸ G1.subgroupOf G2)) ∧
         (∃ h : G2.Normal, haveI := h;
           Nonempty ((G.carrier ⧸ G2) ≃* (alternatingGroup (Fin 5) × alternatingGroup (Fin 5)))) ∧
         IsMinimalNormal G1 ∧
