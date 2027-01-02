@@ -1082,12 +1082,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: TOPP 69 remaining question: does every triangulation admit a possibly nonplanar isosceles straight-line drawing?
 - From: other-bot
 
-## feat/kourovka-17-38
-- Problem: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-38
-- Kid-simple: The open question is: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
-- From: other-bot
-
 ## feat/kourovka-14-90
 - Problem: Kourovka 14.90: for a finite p-group of abundance a and class c, is there t depending only on a such that the lower and upper central series agree as gamma_i = zeta_(c-i+1) for i >= t?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-14-90

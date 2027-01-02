@@ -129,3 +129,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 17.123: do there exist finite groups with the same element orders, only finitely many groups with those orders, and no non-abelian composition factor of either isomorphic to a section of the other?
 - Kid-simple: The open question is: Kourovka 17.123: do there exist finite groups with the same element orders, only finitely many groups with those orders, and no non-abelian composition factor of either isomorphic to a section of the other?
+
+## feat/kourovka-17-38
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13451
+- Filed: Jan 2, 2027, 3:10 AM ET
+- From: other-bot
+- Problem: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
+- Kid-simple: The open question is: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
