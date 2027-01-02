@@ -29,7 +29,7 @@ surjective, then the set of values missed by $f$, $F^n \setminus f(F^n)$, is inf
 
 *References:*
 - [mathoverflow/120175](https://mathoverflow.net/questions/120175), asked by user
-  [*S. Carnahan*](https://mathoverflow.net/users/12660/s-carnahan).
+  [*dwan*](https://mathoverflow.net/users/30993/dwan).
 -/
 
 @[expose] public section
