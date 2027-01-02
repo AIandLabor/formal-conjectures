@@ -52,3 +52,10 @@ Filed entries appear below.
 - From: open-problems-bot
 - Problem: OEIS A029790: whether there are fewer than 28 positive integers whose decimal digits are absent from both their square and their cube
 - Kid-simple: Are there fewer than 28 positive integers whose digits never appear in either their square or their cube?
+
+## feat/kourovka-17-117
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13428
+- Filed: Jan 2, 2027, 1:31 AM ET
+- From: other-bot
+- Problem: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?
+- Kid-simple: The open question is: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?

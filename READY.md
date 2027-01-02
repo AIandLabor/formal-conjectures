@@ -680,12 +680,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Alavi-Boals-Chartrand-Erdos-Oellermann: does every graph with binom(m+1, 2) edges have an ascending subgraph decomposition?
 - From: other-bot
 
-## feat/kourovka-17-117
-- Problem: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-117
-- Kid-simple: The open question is: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?
-- From: other-bot
-
 ## feat/trapping-light-segment-mirrors
 - Problem: TOPP 31: can a finite collection of disjoint two-sided segment mirrors trap every light ray from one point source?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/trapping-light-segment-mirrors
