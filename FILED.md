@@ -136,3 +136,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
 - Kid-simple: The open question is: Kourovka 17.38: does the class of saturated hereditary formations in which the finite supersoluble groups are radical have a largest element?
+
+## feat/kourovka-17-48
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13452
+- Filed: Jan 2, 2027, 3:13 AM ET
+- From: other-bot
+- Problem: Jaligot: is the free product of two groups with stable first-order theories itself stable?
+- Kid-simple: The open question is: Jaligot: is the free product of two groups with stable first-order theories itself stable?

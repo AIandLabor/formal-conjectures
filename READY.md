@@ -632,12 +632,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Arkin-Held-Mitchell-Skiena: does every convex 3-polytope have a tetrahedralization on its own vertices whose dual graph has a Hamiltonian path?
 - From: other-bot
 
-## feat/kourovka-17-48
-- Problem: Jaligot: is the free product of two groups with stable first-order theories itself stable?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-17-48
-- Kid-simple: The open question is: Jaligot: is the free product of two groups with stable first-order theories itself stable?
-- From: other-bot
-
 ## feat/vertex-unfolding-polyhedra
 - Problem: Demaine-Eppstein-Erickson-Hart-O'Rourke: does every convex polyhedron have a vertex-unfolding?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/vertex-unfolding-polyhedra
