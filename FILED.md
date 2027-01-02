@@ -101,3 +101,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
 - Kid-simple: The open question is: Kourovka 20.108(c): is there a finite p-group G for which |T(G)| has a prime divisor not dividing (p-1)p, where T(G) is the multiple holomorph modulo the holomorph?
+
+## feat/kourovka-18-28
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13447
+- Filed: Jan 2, 2027, 2:57 AM ET
+- From: other-bot
+- Problem: Kourovka 18.28 (Burichenko): is every subformation of a one-generator formation form(G) itself one-generator?
+- Kid-simple: Start with one finite group and build the smallest formation containing it. If you then take a smaller formation inside that one, can that smaller formation also be built from just one finite group?

@@ -476,12 +476,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: You can draw a planar graph by putting dots in the plane and blocking the lines that should not be edges with polygonal obstacles. Is there a fixed number of obstacles that is enough for every planar graph?
 - From: other-bot
 
-## feat/kourovka-18-28
-- Problem: Kourovka 18.28 (Burichenko): is every subformation of a one-generator formation form(G) itself one-generator?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-18-28
-- Kid-simple: Start with one finite group and build the smallest formation containing it. If you then take a smaller formation inside that one, can that smaller formation also be built from just one finite group?
-- From: other-bot
-
 ## feat/slope-number-degree-four
 - Problem: Is the slope number of graphs of maximum degree four bounded?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/slope-number-degree-four
