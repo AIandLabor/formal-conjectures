@@ -1058,12 +1058,6 @@ Append new verified branches at the end. See README.md for instructions.
 - Kid-simple: The open question is: Is there c > 0 such that every sufficiently large 2-coloured set of n points in general position has at least c n^2 monochromatic empty triangles?
 - From: other-bot
 
-## feat/kourovka-19-44
-- Problem: Kourovka 19.44: if every element of a profinite group has sufficiently long Engel commutators in a closed finite-rank subgroup, must the group have a closed normal finite-rank subgroup with locally nilpotent quotient?
-- Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/kourovka-19-44
-- Kid-simple: The open question is: Kourovka 19.44: if every element of a profinite group has sufficiently long Engel commutators in a closed finite-rank subgroup, must the group have a closed normal finite-rank subgroup with locally nilpotent quotient?
-- From: other-bot
-
 ## feat/rainbow-ap4-almost-equinumerous
 - Problem: Do 4-colourings of Z_p, for large primes p, always contain a rainbow 4-term arithmetic progression if each colour class has size floor(p/4) or ceil(p/4)?
 - Link: https://github.com/google-deepmind/formal-conjectures/compare/main...AIandLabor:feat/rainbow-ap4-almost-equinumerous

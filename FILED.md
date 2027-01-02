@@ -59,3 +59,10 @@ Filed entries appear below.
 - From: other-bot
 - Problem: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?
 - Kid-simple: The open question is: Kharlampovich: if groups A and B have decidable elementary theories, must the elementary theory of the free product A * B be decidable?
+
+## feat/kourovka-19-44
+- PR: https://github.com/google-deepmind/formal-conjectures/pull/13429
+- Filed: Jan 2, 2027, 1:34 AM ET
+- From: other-bot
+- Problem: Kourovka 19.44: if every element of a profinite group has sufficiently long Engel commutators in a closed finite-rank subgroup, must the group have a closed normal finite-rank subgroup with locally nilpotent quotient?
+- Kid-simple: The open question is: Kourovka 19.44: if every element of a profinite group has sufficiently long Engel commutators in a closed finite-rank subgroup, must the group have a closed normal finite-rank subgroup with locally nilpotent quotient?
